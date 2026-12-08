@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phu Pwint Ko CV</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+Myanmar:wght@400;600&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<style>
+/* Layout: dark teal sidebar (contact, languages, toolkit) beside a white main column.
+   Main column is a ruled ledger: dates in the left gutter, substance on the right. */
+:root{
+  --bg:#E8ECEC; --paper:#FFFFFF; --ink:#141A1C; --muted:#56646A; --rule:#D9E0E0;
+  --link:#0B6460; --gold:#E2A12B; --chip:#EDF2F1;
+  --side-bg:#0F2E2D; --side-ink:#EAF3F1; --side-muted:#9DBDB8; --side-rule:#2A5754;
+  --f-display:"Bricolage Grotesque","Noto Sans SC","Noto Sans Myanmar",system-ui,sans-serif;
+  --f-body:"Instrument Sans","Noto Sans SC","Noto Sans Myanmar",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0B0F10; --paper:#12181A; --ink:#E6ECEC; --muted:#94A3A6; --rule:#26312F;
+    --link:#6FD0C7; --chip:#1A2427; --side-bg:#0A2322; --side-rule:#1F4441; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0B0F10; --paper:#12181A; --ink:#E6ECEC; --muted:#94A3A6; --rule:#26312F;
+  --link:#6FD0C7; --chip:#1A2427; --side-bg:#0A2322; --side-rule:#1F4441; color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font:15px/1.62 var(--f-body); -webkit-font-smoothing:antialiased;
+  padding-block:clamp(16px,4vw,48px);
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+}
+a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:2px}
+
+.sheet{
+  max-width:1080px; margin:0 auto; display:grid;
+  grid-template-columns:300px minmax(0,1fr);
+  background:var(--paper); border:1px solid var(--rule);
+}
+
+/* ---------- Sidebar ---------- */
+aside{background:var(--side-bg);color:var(--side-ink);padding:44px 30px 48px;min-width:0}
+.side-inner{position:sticky;top:28px;display:flex;flex-direction:column;gap:34px}
+.mono-mark{
+  width:58px;height:58px;border:1.5px solid var(--gold);display:grid;place-items:center;
+  font:800 20px/1 var(--f-display);letter-spacing:.04em;color:var(--gold);
+}
+aside h2{
+  margin:0 0 14px;padding-bottom:9px;border-bottom:1px solid var(--side-rule);
+  font:500 11px/1 var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--side-muted);
+}
+aside a{color:var(--side-ink)}
+.contact{display:grid;gap:14px;margin:0}
+.contact dt{font:400 11px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--side-muted);margin-bottom:5px}
+.contact dd{margin:0;overflow-wrap:anywhere}
+.langs{list-style:none;margin:0;padding:0;display:grid;gap:13px}
+.langs li{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:baseline}
+.langs b{font-weight:600}
+.langs small{grid-column:1;color:var(--side-muted);font-size:12.5px;line-height:1.4}
+.dots{grid-column:2;grid-row:1;display:flex;gap:4px}
+.dots i{width:7px;height:7px;border-radius:50%;border:1px solid var(--side-muted)}
+.dots i.on{background:var(--gold);border-color:var(--gold)}
+.tool{margin:0 0 15px}
+.tool:last-child{margin-bottom:0}
+.tool h3{margin:0 0 3px;font-size:13px;font-weight:600}
+.tool p{margin:0;font-size:13.5px;line-height:1.55;color:var(--side-muted)}
+
+/* ---------- Main ---------- */
+main{padding:52px 52px 60px;min-width:0}
+.head h1{
+  margin:0;font:800 clamp(2.5rem,5.2vw,3.7rem)/.98 var(--f-display);
+  letter-spacing:-.035em;text-wrap:balance;
+}
+.head .role{margin:14px 0 0;font-size:1.08rem;font-weight:500}
+.head .where{margin:2px 0 0;color:var(--muted)}
+.head .quote{
+  margin:26px 0 0;padding-top:16px;position:relative;
+  font:400 13px/1.5 var(--f-mono);color:var(--muted);letter-spacing:.01em;
+}
+.head .quote::before{content:"";position:absolute;top:0;left:0;width:30px;height:3px;background:var(--gold)}
+
+section{margin-top:46px}
+section>h2{
+  display:flex;align-items:center;gap:16px;margin:0 0 6px;
+  font:500 12px/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;
+}
+section>h2::after{content:"";flex:1;height:1px;background:var(--rule)}
+.profile p{margin:14px 0 0;max-width:68ch;font-size:1.04rem;line-height:1.7}
+
+.row{display:grid;grid-template-columns:128px minmax(0,1fr);gap:8px 28px;padding:20px 0;border-bottom:1px solid var(--rule)}
+.row:last-child{border-bottom:0}
+.when{font:400 12.5px/1.55 var(--f-mono);color:var(--muted);padding-top:3px}
+.when span{display:block}
+.when .now{color:var(--link);font-weight:500}
+.when .now::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--gold);margin-right:7px;vertical-align:1px}
+.what{min-width:0}
+.what h3{margin:0;font-size:1.08rem;font-weight:600;line-height:1.35;text-wrap:balance}
+.org{margin:2px 0 0;color:var(--muted)}
+.what p.desc{margin:9px 0 0;max-width:66ch}
+.what ul{list-style:none;margin:9px 0 0;padding:0;display:grid;gap:6px;max-width:66ch}
+.what li{position:relative;padding-left:18px}
+.what li::before{content:"";position:absolute;left:0;top:.8em;width:9px;height:1px;background:var(--muted)}
+.facts{display:flex;flex-wrap:wrap;gap:6px;margin:11px 0 0}
+.facts span{background:var(--chip);padding:2px 9px;border-radius:3px;font:400 12.5px/1.6 var(--f-mono)}
+.kind{display:inline-block;margin-bottom:5px;font:500 10.5px/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--link)}
+.cite{margin:0;max-width:66ch}
+.cite em{font-style:italic}
+.links{display:flex;flex-wrap:wrap;gap:4px 18px;margin:9px 0 0;font-size:13.5px;font-weight:500}
+
+@media (max-width:880px){
+  .sheet{grid-template-columns:minmax(0,1fr)}
+  aside{order:2;padding:36px 24px 40px}
+  .side-inner{position:static;gap:30px}
+  main{padding:36px 22px 40px}
+}
+@media (max-width:560px){
+  .row{grid-template-columns:minmax(0,1fr);gap:4px}
+  .when{display:flex;flex-wrap:wrap;gap:0 6px;padding-top:0}
+  .when span:not(:first-child)::before{content:"– "}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .sheet{border:0;max-width:none}
+  .side-inner{position:static}
+  aside,.facts span{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .row{break-inside:avoid}
+}
+</style>
+
+<div class="sheet" id="cv">
+  <aside><div class="side-inner" id="side"></div></aside>
+  <main id="main"></main>
+</div>
+
+<script>
+/* =====================================================================
+   Everything on the page is generated from this block.
+   • Change any text between the quotes.
+   • Reorder sections: change the `order` list.  Remove a name to hide a section.
+   • Reorder entries (e.g. conferences): drag lines up/down inside their [ ] list.
+   • Formatting inside text: **bold**   *italic*
+   • Language dots: `level` runs 1 to 5.
+   ===================================================================== */
+const CV = {
+  name: "Phu Pwint Ko",
+  monogram: "Phu",
+  role: "Doctoral researcher",
+  affiliation: "Yunnan Normal University, China",
+  where: "Based in Kunming, originally from Yangon",
+  quote: "Language is my focus; technology is my toolkit.",
+
+  email: "phupwintko2@gmail.com",
+
+  /* Sections appear in this order. Names must match the keys below. */
+  order: ["profile", "education", "publications", "conferences", "experience"],
+
+  titles: {
+    profile: "Profile",
+    education: "Education",
+    publications: "Selected publications",
+    conferences: "Recent conference presentations",
+    experience: "Experience"
+  },
+
+  profile: [
+    "I work where language meets technology, with a particular interest in how linguistic capital shapes the modern environment. My background spans natural language processing and IT, and I work in Burmese, Chinese, Korean and English.",
+    "I am currently a doctoral candidate researching Chinese and Burmese modal particles. Alongside the research I teach languages, translate books and reference works, and present data-driven approaches to language education."
+  ],
+
+  education: [
+    {
+      title: "Doctoral Program in International Chinese Language Education",
+      org: "Yunnan Normal University, China",
+      from: "Sep 2024", to: "Present",
+      desc: "Comparative study of Chinese and Burmese modal particles, based on a multilingual media and film corpus. Research proposal accepted; work in progress.",
+      facts: ["Supervisor: Chunhong Qi"]
+    },
+    {
+      title: "Intensive Chinese Language Course",
+      org: "",
+      from: "Sep 2023", to: "Jul 2024"
+    },
+    {
+      title: "M.Sc. in Information and Communications Technologies",
+      org: "Asian Institute of Technology, Thailand",
+      from: "Jan 2020", to: "Dec 2021",
+      desc: "Thesis: *The Use of Social Media to Support Academic Remote Learning in Myanmar*.",
+      facts: ["GPA 3.88 / 4.00", "Thesis grade: Excellent", "Supervisor: Vatcharaporn Esichaikul"]
+    },
+    {
+      title: "B.A. in ICT, Natural Language Processing",
+      org: "Busan University of Foreign Studies, South Korea",
+      from: "Aug 2015", to: "Feb 2019",
+      facts: ["GPA 4.46 / 4.50", "Ranked 1st of 120", "Supervisor: Pum-mo Ryu"]
+    }
+  ],
+
+  /* Newest first. `kind` is the small label above each entry. */
+  publications: [
+    
+    
+    {
+      year: "2026", kind: "Literary translation",
+      cite: "Ko, P. P. (2026). *မြက်ရိုင်း* (Wild Grass). My Burmese translation of Lu Xun’s *野草*. Ngwe Thazin Publishing House.",
+      links: [{ label: "Book page", url: "https://www.myanmarbookshop.com/MyanmarBooks/BookDetails/62278" }]
+    },{
+      year: "2026", kind: "Book, translation and narration",
+      cite: "Zhang, H., Bai, C., & Ko, P. P. (2026). *中国工匠故事* (Stories of Chinese Artisans), Burmese–Chinese bilingual edition. World Publishing Corporation.",
+      note: "Translated and recorded the Burmese texts.",
+      links: [{ label: "Book page", url: "http://ahwp.tsxcfw.com/bookshow.asp?id=3178598" }]
+    },{
+      year: "2026", kind: "Research Article",
+      cite: "Ko, P. P., & Qi, C. (2026). *Data-Driven Analysis of “Chinese+” Talent Demand in Myanmar’s Labor Market.* Advances in Transdisciplinary Engineering, IOS Press.",
+      note: "EI-indexed, 2026.",
+      links: [{ label: "Read on IOS Press Ebooks", url: "https://doi.org/10.3233/ATDE260185" }]
+    }, {
+      year: "2018", kind: "Online dictionary",
+      cite: "Park, J., Lay, U. K., Kang, M., Ko, P. P., Oo, U. M., Cheon, K., & Lee, J. *Myanmar-Korean Dictionary.* Busan University of Foreign Studies and Naver.",
+      links: [{ label: "Naver Myanmar-Korean Dictionary", url: "https://dict.naver.com/mykodict" }]
+    },
+    {
+      year: "2017", kind: "Research Article",
+      cite: "Ko, P. P., Lay, U. K., & Ryu, P. (2017). *A Study of POS Tag Standard for Morphological Analysis of Myanmar Language.* Proceedings of the Korea Information Science Society (KISS), Jeju, South Korea.",
+      links: [{ label: "Read on DBpia", url: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07207763" }]
+    },
+   
+  ],
+
+  /* Listed in the order you want them to appear. */
+  conferences: [
+    {
+      year: "2025",
+      name: "ICOFIS International Joint Conference",
+      place: "Yangon, Myanmar, and online",
+      desc: "Presented a comparative study of Burmese sentence-ending particles, analysed through Mandarin modal-particle frameworks, to contribute to cross-linguistic theory."
+    },
+    {
+      year: "2025",
+      name: "South and Southeast Asia International Chinese Education Conference",
+      place: "Kunming, China",
+      desc: "Presented an offline learning solution built on USSD and a knowledge graph, designed to narrow the digital divide in regions with low connectivity."
+    },
+    {
+      year: "2025",
+      name: "2nd Annual International Conference on Information Engineering & Intelligent Manufacturing and Cloud Computing (ICIMCC 2025)",
+      place: "Online",
+      desc: "Delivered a data-driven analysis of “Chinese+” talent demand in Myanmar, bringing computational modelling into international language education and recruitment."
+    },
+    {
+      year: "2026",
+      name: "NeXus 2026 Interdisciplinary Conference",
+      place: "Online",
+      desc: "Gave a talk on how Chinese video games such as Genshin Impact can contribute to cultural imagination."
+    }
+  ],
+
+  /* Newest first. Each entry can have a `desc` sentence or a `bullets` list. */
+  experience: [
+    {
+      title: "Lecturer",
+      org: "Bowen School, Myanmar",
+      from: "Mar 2026", to: "Present",
+      desc: "Teach remote Chinese courses to employees of language-school clients who do not speak Chinese, using structured digital instruction and interactive sessions to secure effective learning outcomes."
+    },
+    {
+      title: "Teaching Assistant",
+      org: "Yunnan Normal University, China",
+      from: "Apr 2025", to: "Jul 2025",
+      desc: "Under Professor Chunhong Qi, supported a cohort of first-year TCSOL undergraduates by analysing student performance data and automating grading, which produced a knowledge graph for refining instructional strategies."
+    },
+    {
+      title: "Lecturer",
+      org: "Yunnan Normal University, China",
+      from: "Sep 2023", to: "Dec 2023",
+      desc: "Taught third-year undergraduates in the Myanmar department with a multimedia-driven approach that accelerated everyday proficiency across all four language skills."
+    },
+    {
+      title: "IT Researcher and Supervisor",
+      org: "Nawarat Global Technology Co., Ltd., Myanmar",
+      from: "Feb 2022", to: "Jan 2023",
+      desc: "Managed IT staff and regularly researched new technologies, strategies, user needs and required improvements for products such as WiFi, CCTV and door access control systems."
+    },
+    {
+      title: "Volunteer Worker",
+      org: "Swan Ya Nant Co., Ltd., Myanmar",
+      from: "Jan 2019", to: "Oct 2019",
+      desc: "Handled high-volume import/export documentation and duty and tax calculations."
+    },
+    {
+      title: "Researcher",
+      org: "Busan University of Foreign Studies, South Korea",
+      from: "Jun 2017", to: "Dec 2018",
+      bullets: [
+        "Translated a 30,000-entry database of headwords and example sentences for the NAVER Myanmar-Korean Online Dictionary project.",
+        "Served as lead editor and translator, managing peer review to keep linguistic standards high for a public-facing digital tool."
+      ]
+    },
+    {
+      title: "Assistant",
+      org: "Center of Teaching & Learning, Busan University of Foreign Studies, South Korea",
+      from: "Aug 2015", to: "Feb 2019",
+      desc: "Translated research reports for a Ministry of Education project, bridged language gaps for foreign faculty, and kept government-funded academic support running smoothly."
+    }
+  ],
+
+  languages: [
+    { name: "Burmese",  detail: "Native",                          level: 5 },
+    { name: "Korean",   detail: "TOPIK 6, highest level",          level: 5 },
+    { name: "English",  detail: "IELTS 7.5, C1 Advanced",          level: 4 },
+    { name: "Mandarin", detail: "HSK 5, HSKK Advanced",            level: 4 },
+    { name: "Indonesian", detail: "Basic communication",           level: 1 }
+  ],
+
+  toolkit: [
+    { label: "EdTech and AI",   items: "AIGC for teaching, LMS management, AI-driven research optimisation" },
+    { label: "Linguistic data", items: "Python (NLP and prototyping), SPSS, Praat, AntConc, ELAN" },
+    { label: "Media and office", items: "ffmpeg multimedia automation, MS Office, WPS" }
+  ]
+};
+/* ============================ END OF EDITABLE BLOCK ============================ */
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
+const link = l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`;
+
+function when(from, to) {
+  const end = to === "Present" ? `<span class="now">Present</span>` : `<span>${esc(to)}</span>`;
+  return `<div class="when"><span>${esc(from)}</span>${to ? end : ""}</div>`;
+}
+function body(e) {
+  return `<div class="what">
+    <h3>${md(e.title)}</h3>
+    ${e.org ? `<p class="org">${md(e.org)}</p>` : ""}
+    ${e.desc ? `<p class="desc">${md(e.desc)}</p>` : ""}
+    ${e.bullets ? `<ul>${e.bullets.map(b => `<li>${md(b)}</li>`).join("")}</ul>` : ""}
+    ${e.facts ? `<div class="facts">${e.facts.map(f => `<span>${md(f)}</span>`).join("")}</div>` : ""}
+  </div>`;
+}
+
+const SECTIONS = {
+  profile: () => CV.profile.map(p => `<p>${md(p)}</p>`).join(""),
+  education: () => CV.education.map(e => `<article class="row">${when(e.from, e.to)}${body(e)}</article>`).join(""),
+  experience: () => CV.experience.map(e => `<article class="row">${when(e.from, e.to)}${body(e)}</article>`).join(""),
+  conferences: () => CV.conferences.map(c => `
+    <article class="row">
+      <div class="when"><span>${esc(c.year)}</span></div>
+      <div class="what"><h3>${md(c.name)}</h3><p class="org">${md(c.place)}</p><p class="desc">${md(c.desc)}</p></div>
+    </article>`).join(""),
+  publications: () => CV.publications.map(p => `
+    <article class="row">
+      <div class="when"><span>${esc(p.year)}</span></div>
+      <div class="what">
+        <span class="kind">${esc(p.kind)}</span>
+        <p class="cite">${md(p.cite)}</p>
+        ${p.note ? `<p class="org">${md(p.note)}</p>` : ""}
+        ${p.links ? `<div class="links">${p.links.map(link).join("")}</div>` : ""}
+      </div>
+    </article>`).join("")
+};
+
+document.getElementById("main").innerHTML = `
+  <header class="head">
+    <h1>${esc(CV.name)}</h1>
+    <p class="role">${esc(CV.role)}</p>
+    <p class="where">${esc(CV.affiliation)} · ${esc(CV.where)}</p>
+    <p class="quote">${esc(CV.quote)}</p>
+  </header>` +
+  CV.order.filter(k => SECTIONS[k]).map(k =>
+    `<section class="${k === "profile" ? "profile" : ""}"><h2>${esc(CV.titles[k])}</h2>${SECTIONS[k]()}</section>`).join("");
+
+document.getElementById("side").innerHTML = `
+  <div class="mono-mark" aria-hidden="true">${esc(CV.monogram)}</div>
+  <div><h2>Contact</h2>
+    <dl class="contact">
+      <div><dt>Email</dt><dd><a href="mailto:${esc(CV.email)}">${esc(CV.email)}</a></dd></div>
+      <div><dt>Location</dt><dd>${esc(CV.where)}</dd></div>
+    </dl>
+  </div>
+  <div><h2>Languages</h2>
+    <ul class="langs">${CV.languages.map(l => `
+      <li><b>${esc(l.name)}</b>
+        <span class="dots" role="img" aria-label="${l.level} of 5">${[1,2,3,4,5].map(n => `<i class="${n <= l.level ? "on" : ""}"></i>`).join("")}</span>
+        <small>${esc(l.detail)}</small></li>`).join("")}
+    </ul>
+  </div>
+  <div><h2>Toolkit</h2>
+    ${CV.toolkit.map(t => `<div class="tool"><h3>${esc(t.label)}</h3><p>${esc(t.items)}</p></div>`).join("")}
+  </div>`;
+document.title = CV.name + " CV";
+</script>
+
+</html>
